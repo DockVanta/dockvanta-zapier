@@ -1,0 +1,37 @@
+{
+  "name": "dockvanta-zapier",
+  "version": "1.0.0",
+  "description": "Official DockVanta Zapier CLI integration for warehouse orders, inventory availability, shipments, and signed REST Hook triggers.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "DockVanta <support@dockvanta.com>",
+  "homepage": "https://dockvanta.com/integrations/zapier/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dockvanta/dockvanta-zapier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dockvanta/dockvanta-zapier/issues",
+    "email": "support@dockvanta.com"
+  },
+  "keywords": [
+    "zapier",
+    "zapier-platform-core",
+    "dockvanta",
+    "wms",
+    "warehouse-management",
+    "fulfillment",
+    "inventory",
+    "webhooks"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "validate": "node test/validate-app.js"
+  },
+  "dependencies": {
+    "zapier-platform-core": "^19.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

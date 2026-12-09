@@ -1,0 +1,7 @@
+node_modules/
+.zapierapprc
+.env
+.env.*
+coverage/
+*.log
+.DS_Store
